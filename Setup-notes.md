@@ -35,6 +35,25 @@
      render: h => h(App)
    }).$mount('#app')
 ```
+### icon fonts 
+ 
+from you linux shell into root of your vue app project, copy whole vendor folder to public 
+
+```
+cp -r ../node_modules/eom-form/public/vendor ./public
+```
+
+finally edit index.html to load icon fonts
+
+```html
+<head>
+    ...
+    <!-- Icons. Uncomment required icon fonts -->
+    <link rel="stylesheet" href="<%= BASE_URL %>vendor/fonts/fontawesome.css">
+    <link rel="stylesheet" href="<%= BASE_URL %>vendor/fonts/ionicons.css">
+    ...
+</head>
+```
 
 ### Running our Development server
 
