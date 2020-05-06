@@ -10,7 +10,46 @@
    vue create my-vue-app
 ```
 
-### Install eom-form
+This command will download our project-related files in my-vue-app folder.
+
+Once you run this command you will prompt with different questions.
+
+Select the manually select features option by using your down arrow keys and hit enter.
+
+```
+Vue CLI v3.0.0
+? Please pick a preset:
+  default (babel, eslint)
+❯ Manually select features
+```
+
+Now it will prompt with various add-ons to add in our project Use spacebar to select CSS Pre-processors then hit enter.
+
+```
+? Please pick a preset: Manually select features
+? Check the features needed for your project:
+ ◉ Babel
+ ◯ TypeScript
+ ◯ Progressive Web App (PWA) Support
+ ◉ Router
+ ◯ Vuex
+❯◉ CSS Pre-processors
+ ◉ Linter / Formatter
+ ◯ Unit Testing
+ ◯ E2E Testing
+```
+Now it will ask for choose your CSS pre-processor by using arrow keys to select your favorite preprocessor.
+
+We will go with SCSS/SASS.
+```
+? Pick a CSS pre-processor (PostCSS, Autoprefixer
+ and CSS Modules are supported by default): (Use arrow keys)
+❯ SCSS/SASS
+  LESS
+  Stylus
+````
+
+## Install eom-form
 
 ```
    npm install eom-form --save
