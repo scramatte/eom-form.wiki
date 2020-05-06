@@ -193,6 +193,16 @@ export default {
 
 ### Running our Development server
 
+Create vue.config.js file into my-vue-app root folder
+```
+module.exports = {
+  devServer: {
+	  disableHostCheck: true,
+          public: '0.0.0.0:8080',
+  }
+}
+```
+
 ```
    npm run serve
 ```
