@@ -125,8 +125,24 @@ finally edit index.html to load icon fonts
 ### create/copy schema json file
 ```
 cp -r ../node_modules/eom-form/src/data/schema.json src/
-``` 
-
+```
+```json
+{
+  "firstName": {
+    "component": "EomInput",
+    "label": "firstname",
+    "icon": "ion ion-ios-person",
+    "help" : "introduce tu nombre",
+    "validations": {
+      "required": {
+      },
+      "minLength": {
+        "min": 3
+      }
+    }
+  }
+}
+````
 ### Create a form
 
 Edit any component such views/about.vue and replace content with following code
