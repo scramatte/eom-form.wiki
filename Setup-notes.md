@@ -6,7 +6,7 @@
 
 ### Creating Our Vue project
 
-We take the following step from [Vue CLI 3 tutorial](https://reactgo.com/vue-cli3-tutorial-creating-project/)
+We copy the following setup steps from [Vue CLI 3 tutorial](https://reactgo.com/vue-cli3-tutorial-creating-project/) tutorial.
 
 ```
    vue create my-vue-app
