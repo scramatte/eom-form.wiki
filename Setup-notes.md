@@ -6,7 +6,7 @@
 
 ### Creating our Vue project
 
-If you already have a project you can skip this part and follow to "Install eom-form" step
+_If you already have a running project you can skip this part and go to "Install eom-form" step_
 
 We copy the following setup 
 steps from [Vue CLI 3 tutorial](https://reactgo.com/vue-cli3-tutorial-creating-project/) tutorial.
