@@ -1,18 +1,18 @@
+_If you already have a running project you can skip this part and go to "Install eom-form" step_
+
 ### Installing Vue Cli
 
 ```
-   npm install -g @vue/cli
+npm install -g @vue/cli
 ```
 
 ### Creating our Vue project
-
-_If you already have a running project you can skip this part and go to "Install eom-form" step_
 
 We copy the following setup 
 steps from [Vue CLI 3 tutorial](https://reactgo.com/vue-cli3-tutorial-creating-project/) tutorial.
 
 ```
-   vue create my-vue-app
+vue create my-vue-app
 ```
 
 This command will download our project-related files in my-vue-app folder.
@@ -223,6 +223,6 @@ module.exports = {
 ```
 
 ```
-   npm run serve
+npm run serve
 ```
 
