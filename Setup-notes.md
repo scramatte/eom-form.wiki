@@ -194,7 +194,7 @@ export default {
 ### Running our Development server
 
 Create vue.config.js file into my-vue-app root folder
-```
+```javascript
 module.exports = {
   devServer: {
 	  disableHostCheck: true,
