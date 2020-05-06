@@ -4,9 +4,12 @@
    npm install -g @vue/cli
 ```
 
-### Creating Our Vue project
+### Creating our Vue project
 
-We copy the following setup steps from [Vue CLI 3 tutorial](https://reactgo.com/vue-cli3-tutorial-creating-project/) tutorial.
+If you already have a project you can skip this part and follow to "Install eom-form" step
+
+We copy the following setup 
+steps from [Vue CLI 3 tutorial](https://reactgo.com/vue-cli3-tutorial-creating-project/) tutorial.
 
 ```
    vue create my-vue-app
