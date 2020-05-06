@@ -6,6 +6,8 @@
 
 ### Creating Our Vue project
 
+We take the following step from [Vue CLI 3 tutorial](https://reactgo.com/vue-cli3-tutorial-creating-project/)
+
 ```
    vue create my-vue-app
 ```
@@ -47,7 +49,34 @@ We will go with SCSS/SASS.
 ❯ SCSS/SASS
   LESS
   Stylus
-````
+```
+We will then choose ESLint+Prettier option for our project.
+```
+? Pick a linter / formatter config:
+  ESLint with error prevention only
+  ESLint + Airbnb config
+  ESLint + Standard config
+❯ ESLint + Prettier
+```
+Now It will prompt with additional lint features option choose Lint on save option and hit enter.
+```
+? Pick additional lint features
+> to invert selection)
+❯◉ Lint on save
+ ◯ Lint and fix on commit
+```
+Now choose dedicated config files option.
+```
+? Where do you prefer placing config for Babel,
+PostCSS, ESLint, etc.?
+❯ In dedicated config files
+  In package.json
+```
+We will ask for Save this as a preset for future projects enter N for this project.
+
+```
+Save this as a preset for future projects? (y/N): N
+```
 
 ## Install eom-form
 
@@ -74,7 +103,7 @@ We will go with SCSS/SASS.
      render: h => h(App)
    }).$mount('#app')
 ```
-### icon fonts 
+### Load icon fonts 
  
 from you linux shell into root of your vue app project, copy whole vendor folder to public 
 
@@ -93,6 +122,74 @@ finally edit index.html to load icon fonts
     ...
 </head>
 ```
+### create/copy schema json file
+```
+cp -r ../node_modules/eom-form/src/data/schema.json src/
+``` 
+
+### Create a form
+
+Edit any component such views/about.vue and replace content with following code
+
+```vue
+<template>
+  <div id="app">
+   <b-container class="p-5">
+      <b-alert :variant="status.variant" dismissible v-model="status.invalid" v-if="status.message">
+        {{ status.message }}
+      </b-alert>
+
+      <form class="mb-3" @submit.prevent="handleSubmit" novalidate>
+        <EomForm
+          :schema="schema"
+          v-model="model"
+          ref="eomForm"
+        />
+        <b-btn variant="success" type="submit">submit</b-btn>
+      </form>
+    </b-container>
+  </div>
+</template>
+
+<script>
+import schema from './schema.json'
+
+export default {
+  name: 'App',
+  components: {
+  },
+  data () {
+    return {
+      status: {
+        message: '',
+        variant: 'success',
+        invalid: false
+      },
+      schema,
+      model: {},
+    }
+  },
+  methods: {
+    handleSubmit () {
+      this.status.message = ''
+      let valid = this.$refs.eomForm.validate()
+
+      if (!valid) {
+        console.warn('invalid form')
+        this.status = {
+          message:  'invalid_datas',
+          variant:  'danger',
+          invalid: true
+        }
+        return
+      }
+    }
+  }
+}
+</script>
+```
+
+
 
 ### Running our Development server
 
